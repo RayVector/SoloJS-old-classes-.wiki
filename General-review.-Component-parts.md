@@ -177,6 +177,7 @@ import Sjs from '../sjs/Sjs'
 import MainElement from './elements/MainElement'
 import SecondElement from './elements/SecondElement'
 
-new Sjs().init('app', [MainElement, SecondElement]) // array of neighbors, you can pass one element or array of elements
+  // array of neighbors, you can pass one element or array of elements
+new Sjs().init('app', [MainElement, SecondElement])
 ```
 ___
