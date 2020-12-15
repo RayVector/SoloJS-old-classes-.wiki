@@ -6,7 +6,8 @@ ___
 
 ```javascript
   methods = {
-    doEmit: () => this.emit(emitName, emitData) // emit method to parent, emitName should be like emit event in parent,
+    // emit method to parent, emitName should be like emit event in parent
+    doEmit: () => this.emit(emitName, emitData) 
   }
 ```
 
